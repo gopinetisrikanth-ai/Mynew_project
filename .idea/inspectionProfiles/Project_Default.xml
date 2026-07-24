@@ -1,0 +1,39 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="colorama" />
+          <option value="et_xmlfile" />
+          <option value="exceptiongroup" />
+          <option value="iniconfig" />
+          <option value="Jinja2" />
+          <option value="MarkupSafe" />
+          <option value="numpy" />
+          <option value="openpyxl" />
+          <option value="packaging" />
+          <option value="pandas" />
+          <option value="pluggy" />
+          <option value="Pygments" />
+          <option value="pytest" />
+          <option value="pytest-html" />
+          <option value="pytest-metadata" />
+          <option value="python-dateutil" />
+          <option value="pytz" />
+          <option value="six" />
+          <option value="tomli" />
+          <option value="typing_extensions" />
+          <option value="tzdata" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="snowflake.*" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

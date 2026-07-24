@@ -1,0 +1,6 @@
+EMP_ID,EMP_NAME,EMAIL,PHONE,DEPARTMENT,SALARY,CITY
+101,Rahul,rahul@gmail.com,9876543210,IT,65000,Bangalore
+102,Priya,priya@gmail.com,9876543211,HR,55000,Hyderabad
+103,Amit,amit@gmail.com,9876543212,Finance,70000,Chennai
+104,Sneha,sneha@gmail.com,9876543213,Marketing,60000,Mumbai
+105,Kiran,kiran@gmail.com,9876543214,Sales,58000,Pune

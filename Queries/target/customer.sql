@@ -1,0 +1,1 @@
+select * from sreekanth.public.CUSTOMER_NEW

@@ -1,0 +1,6 @@
+file_to_tts_mappings:
+  - test_id: "emp_data_to_emp_table"
+    file_path: "data/emp_data.csv"
+    table_name: "emp"
+    join_keys: ["emp_id"]
+    tag: "smoke"

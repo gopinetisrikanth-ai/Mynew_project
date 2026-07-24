@@ -1,0 +1,10 @@
+integrated_to_consolidated_mappings:
+  - test_id: "monthly_customer_summary"
+    source_table: "integrated_user_accounts"
+    target_table: "consolidated_customer_summary"
+    join_keys: ["user_id"]
+    not_null_cols: ["user_id", "balance"]
+    foreign_key_check:
+      child_fk: "branch_id"
+      parent_table: "dim_branch"
+      parent_pk: "branch_id"

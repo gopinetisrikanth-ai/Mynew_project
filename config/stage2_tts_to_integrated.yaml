@@ -1,0 +1,17 @@
+tts_to_integrated_mappings:
+  - test_id: "Customer_tts_integrated"
+    # Point to the SQL file paths in your source/target folders
+    source_query_path: "Queries/source/customer.sql"
+    target_query_path: "Queries/target/customer.sql"
+    target_table: "CUSTOMER_NEW"
+    join_keys: ["customer_id"]
+    not_null_cols: ["customer_id", "phone_number", "email"]
+    primary_keys: ["customer_id","city"]
+
+  - test_id: "user_accounts_integration2"
+    source_query_path: "sql_queries/source/tts_user_accounts.sql"
+    target_query_path: "sql_queries/target/integrated_user_accounts.sql"
+    target_table: "integrated_user_accounts"
+    join_keys: ["user_id"]
+    not_null_cols: ["user_id", "user_name", "balance"]
+    primary_keys: ["user_id"]

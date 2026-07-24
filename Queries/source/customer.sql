@@ -1,0 +1,1 @@
+select * from swetha.public.CUSTOMER_NEW;
